@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR"
+	  xmlns:th="http://www.thymeleaf.org"
+	  xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Home</title>
+</head>
+<body>
+	<h1>
+		Bem-vindo,
+		<span sec:authentication="name">usuario</span>
+	</h1>
+
+	<p>Voce esta logado!</p>
+
+	<form th:action="@{/logout}" method="post">
+		<button type="submit">Sair</button>
+	</form>
+</body>
+</html>

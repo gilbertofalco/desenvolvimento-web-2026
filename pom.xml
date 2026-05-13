@@ -11,8 +11,8 @@
 	<groupId>com.app</groupId>
 	<artifactId>Auth</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>Auth</name>
+	<description>Exemplo didatico de autenticacao com Spring Security e Thymeleaf</description>
 	<url/>
 	<licenses>
 		<license/>
