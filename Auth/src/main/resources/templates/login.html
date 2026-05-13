@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <h2>Acesso ao Sistema</h2>
+
+    <div th:if="${param.error}" style="color: red">
+        Usuário ou senha inválidos
+    </div>
+    <div th:if="${param.logout}" style="color: green">
+        Você saiu com sucesso!
+    </div>
+    
+<form th:action="@{/login}" method="post">
+    <input type="text" name="username" placeholder="Usuário" />
+    <input type="password" name="password" placeholder="Senha" />
+    <button type="submit">Entrar</button>
+</form>
+</body>
+</html>
